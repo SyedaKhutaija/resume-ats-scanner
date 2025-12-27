@@ -1,0 +1,7 @@
+python
+machine learning
+react
+apis
+power bi
+sql
+
